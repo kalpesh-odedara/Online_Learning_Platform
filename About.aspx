@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="About.aspx.cs" Inherits="About" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="About.aspx.cs" Inherits="About" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -67,7 +67,7 @@
 
         /* Page Hero */
         .page-hero {
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/about_hero.png');
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/about_bg.png');
             background-size: cover;
             background-position: center;
             height: 400px;
@@ -190,7 +190,7 @@
 
         <!-- Page Hero -->
         <div class="page-hero">
-            <h1>About Use</h1>
+            <h1>About Us</h1>
             <div class="breadcrumb">
                 <a href="Home.aspx">Home</a> / About Us
             </div>
@@ -214,7 +214,7 @@
         <section class="mission-vision">
             <div class="container mv-grid">
                 <div class="mv-image">
-                    <img src="images/mission_vision.png" alt="Our Vision" />
+                    <img src="images/story_final.png" alt="Learning Environment" />
                 </div>
                 <div class="mv-text">
                     <h3>Our Mission</h3>
@@ -262,27 +262,27 @@
                 <p style="text-align:center; color:var(--text-light); max-width:600px; margin:0 auto;">The passionate individuals driving our mission forward.</p>
                 <div class="team-grid">
                     <div class="team-card">
-                        <img src="images/team_1.png" alt="CEO" />
+                        <img src="images/ceo_final.png" alt="CEO" />
                         <div class="team-info">
-                            <h3 class="team-name">David Sterling</h3>
+                            <h3 class="team-name">Ramesh Kumar</h3>
                             <p class="team-role">CEO & Co-Founder</p>
-                            <p class="team-bio">Former tech consultant with a passion for education reform. David leads the strategic vision of LearnFlow.</p>
+                            <p class="team-bio">Former tech consultant with a passion for education reform. Ramesh leads the strategic vision of LearnFlow.</p>
                         </div>
                     </div>
                     <div class="team-card">
-                        <img src="images/team_2.png" alt="CTO" />
+                        <img src="images/cto_final.png" alt="CTO" />
                         <div class="team-info">
-                            <h3 class="team-name">Elena Rodriguez</h3>
+                            <h3 class="team-name">Anjali Sharma</h3>
                             <p class="team-role">Chief Technology Officer</p>
                             <p class="team-bio">Full-stack wizard and AI enthusiast ensuring our platform stays at the cutting edge of technology.</p>
                         </div>
                     </div>
                     <div class="team-card">
-                        <img src="images/team_3.png" alt="Head of Education" />
+                        <img src="images/education_head_final.png" alt="Head of Education" />
                         <div class="team-info">
-                            <h3 class="team-name">Dr. Marcus Chen</h3>
+                            <h3 class="team-name">Dr. Shreedevi Mehta</h3>
                             <p class="team-role">Head of Education</p>
-                            <p class="team-bio">Previously a Dean at a top university, Marcus ensures all our curriculum meets rigorous academic standards.</p>
+                            <p class="team-bio">Previously a Dean at a top university, Jully ensures all our curriculum meets rigorous academic standards.</p>
                         </div>
                     </div>
                 </div>
@@ -304,7 +304,7 @@
                     </div>
                 </div>
                 <div class="culture-image">
-                    <img src="images/office_culture.png" alt="Office Culture" />
+                    <img src="images/culture_final.png" alt="Indian Office Culture" />
                 </div>
             </div>
         </section>
@@ -339,9 +339,9 @@
                     <div class="footer-col">
                         <h4>Contact</h4>
                         <ul>
-                            <li>info@learnflow.com</li>
-                            <li>+1 (555) 123-4567</li>
-                            <li>123 Education Lane, Tech City</li>
+                            <li>sujen12learnflow@gmail.com</li>
+                            <li>93285 92154</li>
+                            <li>Junagadh City</li>
                         </ul>
                     </div>
                 </div>

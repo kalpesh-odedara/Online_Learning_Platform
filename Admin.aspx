@@ -1,4 +1,4 @@
-﻿ <%@ Page Language="C#" AutoEventWireup="true" CodeFile="Admin.aspx.cs" Inherits="Admin" %>
+ <%@ Page Language="C#" AutoEventWireup="true" CodeFile="Admin.aspx.cs" Inherits="Admin" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -38,6 +38,7 @@
         .card-service .card-icon { color: #10b981; background: #d1fae5; }
         .card-contact .card-icon { color: #f59e0b; background: #fef3c7; }
         .card-offer .card-icon { color: #ef4444; background: #fee2e2; }
+        .card-login .card-icon { color: #6366f1; background: #e0e7ff; }
 
         .btn-action { background-color: var(--primary-color); color: white; padding: 12px 28px; border-radius: 8px; font-weight: 600; border: none; cursor: pointer; transition: 0.3s; margin-top: auto; width: 100%; }
         .btn-action:hover { background-color: var(--primary-dark); transform: translateY(-2px); }
@@ -113,6 +114,13 @@
                         <asp:Button ID="btnViewContact" runat="server" Text="View Data" CssClass="btn-action" OnClick="btnViewContact_Click" />
                     </div>
 
+                    <div class="admin-card card-login">
+                        <div class="card-icon">👤</div>
+                        <h3>LOGIN DATA</h3>
+                        <p>Manage registered user accounts.</p>
+                        <asp:Button ID="btnViewLogin" runat="server" Text="View Data" CssClass="btn-action" OnClick="btnViewLogin_Click" />
+                    </div>
+
                     <div class="admin-card card-offer">
                         <div class="card-icon">🎁</div>
                         <h3>UPLOAD OFFER</h3>
@@ -131,6 +139,11 @@
                 <asp:Panel ID="pnlContactData" runat="server" Visible="false" CssClass="data-container">
                     <h3 style="color:#f59e0b;">Contact Table Records</h3>
                     <asp:GridView ID="gvContact" runat="server" CssClass="grid-style" AutoGenerateColumns="true"></asp:GridView>
+                </asp:Panel>
+
+                <asp:Panel ID="pnlLoginData" runat="server" Visible="false" CssClass="data-container">
+                    <h3 style="color:#6366f1;">User Registration Records</h3>
+                    <asp:GridView ID="gvLogin" runat="server" CssClass="grid-style" AutoGenerateColumns="true"></asp:GridView>
                 </asp:Panel>
             </section>
         </asp:Panel>

@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Courses.aspx.cs" Inherits="Courses" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Courses.aspx.cs" Inherits="Courses" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -484,9 +484,9 @@
                     <div class="footer-col">
                         <h4>Contact</h4>
                         <ul>
-                            <li>info@learnflow.com</li>
-                            <li>+1 (555) 123-4567</li>
-                            <li>123 Education Lane, Tech City</li>
+                            <li>sujen12learnflow@gmail.com</li>
+                            <li>93285 92154</li>
+                            <li>Junagadh City</li>
                         </ul>
                     </div>
                 </div>

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
@@ -17,9 +17,13 @@ public partial class Contact : System.Web.UI.Page
 
     protected void Page_Load(object sender, EventArgs e)
     {
+        if (Session["UserEmail"] == null)
+        {
+            Response.Redirect("UserLogin.aspx");
+        }
+
         // Use the connection string from Web.config for consistency
         cn = new SqlConnection(@"Data Source=.\SQLEXPRESS;AttachDbFilename=C:\Users\admin\OneDrive\Pictures\Documents\sujen_project.mdf;Integrated Security=True;Connect Timeout=30;User Instance=True");
-
     }
 
     protected void btnSubmit_Click(object sender, EventArgs e)

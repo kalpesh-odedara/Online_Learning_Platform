@@ -54,13 +54,22 @@ public partial class Admin : System.Web.UI.Page
     protected void btnViewContact_Click(object sender, EventArgs e)
     {
         pnlServiceData.Visible = false;
+        pnlLoginData.Visible = false;
         FetchData("SELECT name, title, message FROM Contact", gvContact, pnlContactData);
     }
 
     protected void btnViewService_Click(object sender, EventArgs e)
     {
         pnlContactData.Visible = false;
+        pnlLoginData.Visible = false;
         FetchData("SELECT * FROM Service", gvService, pnlServiceData);
+    }
+
+    protected void btnViewLogin_Click(object sender, EventArgs e)
+    {
+        pnlContactData.Visible = false;
+        pnlServiceData.Visible = false;
+        FetchData("SELECT FullName, Email, CreatedAt FROM Users", gvLogin, pnlLoginData);
     }
 
     // This section covers your Line 67 and onwards

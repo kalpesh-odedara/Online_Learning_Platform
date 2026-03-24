@@ -1,10 +1,11 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Service.aspx.cs" Inherits="Service" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Service.aspx.cs" Inherits="Service" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
     <title>Become an Instructor - LearnFlow</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <style>
         /* Design System */
@@ -317,7 +318,7 @@
                     <h2>Why Teach with Us?</h2>
                     
                     <div class="benefit-item">
-                        <div class="benefit-icon">🌍</div>
+                        <div class="benefit-icon"><i class="fas fa-globe"></i></div>
                         <div class="benefit-text">
                             <h3>Global Impact</h3>
                             <p>Reach students from over 180 countries and help them change their lives through learning.</p>
@@ -325,7 +326,7 @@
                     </div>
 
                     <div class="benefit-item">
-                        <div class="benefit-icon">💰</div>
+                        <div class="benefit-icon"><i class="fas fa-hand-holding-usd"></i></div>
                         <div class="benefit-text">
                             <h3>Earn Income</h3>
                             <p>Get paid for every student who enrolls in your course. Top instructors earn over $100k/year.</p>
@@ -333,7 +334,7 @@
                     </div>
 
                     <div class="benefit-item">
-                        <div class="benefit-icon">🎓</div>
+                        <div class="benefit-icon"><i class="fas fa-graduation-cap"></i></div>
                         <div class="benefit-text">
                             <h3>Inspire Students</h3>
                             <p>Share your passion and expertise to help others start careers in tech and business.</p>
@@ -341,7 +342,7 @@
                     </div>
 
                     <div class="benefit-item">
-                        <div class="benefit-icon">🚀</div>
+                        <div class="benefit-icon"><i class="fas fa-rocket"></i></div>
                         <div class="benefit-text">
                             <h3>We Market For You</h3>
                             <p>Focus on teaching. We handle the marketing, sales, and platform infrastructure.</p>
@@ -426,9 +427,9 @@
                     <div class="footer-col">
                         <h4>Contact</h4>
                         <ul>
-                            <li>info@learnflow.com</li>
-                            <li>+1 (555) 123-4567</li>
-                            <li>123 Education Lane, Tech City</li>
+                            <li>sujen12learnflow@gmail.com</li>
+                            <li>93285 92154</li>
+                            <li>Junagadh City</li>
                         </ul>
                     </div>
                 </div>

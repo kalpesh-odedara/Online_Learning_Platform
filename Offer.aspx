@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Offer.aspx.cs" Inherits="Offer" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Offer.aspx.cs" Inherits="Offer" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -56,7 +56,10 @@
                 <a href="Home.aspx" class="logo">LearnFlow.</a>
                 <ul class="nav-links">
                     <li><a href="Home.aspx">Home</a></li>
+                    <li><a href="Courses.aspx">Courses</a></li>
                     <li><a href="Offer.aspx" class="active">Offer</a></li>
+                    <li><a href="Service.aspx">Service</a></li>
+                    <li><a href="About.aspx">About</a></li>
                     <li><a href="Contact.aspx">Contact</a></li>
                 </ul>
             </div>
@@ -95,7 +98,31 @@
         </div>
 
         <footer>
-            <p>&copy; 2026 LearnFlow. All rights reserved.</p>
+            <div class="container">
+                <div class="footer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; text-align: left;">
+                    <div class="footer-col">
+                        <h4 style="margin-bottom: 20px; color: white;">LearnFlow.</h4>
+                        <p>Empowering learners worldwide to achieve their dreams through quality online education.</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 style="margin-bottom: 20px; color: white;">Quick Links</h4>
+                        <ul style="list-style: none;">
+                            <li><a href="Home.aspx" style="color: #9ca3af;">Home</a></li>
+                            <li><a href="Courses.aspx" style="color: #9ca3af;">Courses</a></li>
+                            <li><a href="Contact.aspx" style="color: #9ca3af;">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 style="margin-bottom: 20px; color: white;">Contact</h4>
+                        <ul style="list-style: none;">
+                            <li>sujen12learnflow@gmail.com</li>
+                            <li>93285 92154</li>
+                            <li>Junagadh City</li>
+                        </ul>
+                    </div>
+                </div>
+                <p style="border-top: 1px solid #374151; padding-top: 20px;">&copy; 2026 LearnFlow. All rights reserved.</p>
+            </div>
         </footer>
 
         <script type="text/javascript">

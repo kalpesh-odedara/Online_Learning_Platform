@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Contact.aspx.cs" Inherits="Contact" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Contact.aspx.cs" Inherits="Contact" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -70,7 +70,7 @@
 
         /* Page Hero */
         .page-hero {
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/contact_header.png');
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/contact_bg.png');
             background-size: cover;
             background-position: center;
             height: 300px;
@@ -210,11 +210,15 @@
                 <div class="contact-info">
                     <div class="info-card">
                         <h4>📍 Visit Us</h4>
-                        <p>123 Education Lane, Tech Valley, CA 94043</p>
+                        <p>Junagadh City</p>
                     </div>
                     <div class="info-card">
                         <h4>📧 Email Us</h4>
-                        <p>support@learnflow.com</p>
+                        <p>sujen12learnflow@gmail.com</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>📞 Call Us</h4>
+                        <p>93285 92154</p>
                     </div>
                     
                     <div class="map-container">

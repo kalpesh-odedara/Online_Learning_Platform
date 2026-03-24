@@ -1,10 +1,12 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Home.aspx.cs" Inherits="Home" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Home.aspx.cs" Inherits="Home" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
     <title>LearnFlow - Online Learning Platform</title>
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
     <style>
         /* Reset and Base Styles */
         :root {
@@ -506,7 +508,7 @@
                         </div>
                     </div>
                     <div class="hero-image">
-                        <img src="images/hero.png" alt="Students learning online" />
+                        <img src="images/hero_final.png" alt="Indian students learning" />
                     </div>
                 </div>
             </div>
@@ -541,17 +543,17 @@
                 <h2 class="section-title">Start Your Journey in 3 Steps</h2>
                 <div class="features-grid">
                     <div class="feature-card">
-                        <div class="feature-icon">🔍</div>
+                        <div class="feature-icon"><i class="fas fa-search"></i></div>
                         <h3>Find Your Course</h3>
                         <p>Browse through our extensive catalog of courses in programming, design, marketing, and more.</p>
                     </div>
                     <div class="feature-card">
-                        <div class="feature-icon">💻</div>
+                        <div class="feature-icon"><i class="fas fa-laptop"></i></div>
                         <h3>Learn Online</h3>
                         <p>Access high-quality video lectures, downloadable resources, and quizzes at your own pace.</p>
                     </div>
                     <div class="feature-card">
-                        <div class="feature-icon">🏆</div>
+                        <div class="feature-icon"><i class="fas fa-award"></i></div>
                         <h3>Get Certified</h3>
                         <p>Complete the course and earn a verified certificate to validte your new skills and boost your career.</p>
                     </div>
@@ -563,7 +565,7 @@
         <section class="services">
             <div class="container services-container">
                 <div class="services-image">
-                    <img src="images/services.png" alt="Professional Services" />
+                    <img src="images/services_item.png" alt="Collaborative Learning" />
                 </div>
                 <div class="services-content">
                     <p class="section-subtitle">Our Services</p>
@@ -594,7 +596,7 @@
         <section class="benefits">
             <div class="container benefits-container">
                 <div class="benefits-image">
-                     <img src="images/benefits.png" alt="Benefits of Learning" />
+                     <img src="images/benefits_item.png" alt="Indian Classroom Success" />
                 </div>
                 <div class="benefits-content">
                     <p class="section-subtitle">Why Choose Us</p>
@@ -641,9 +643,9 @@
                 <div class="review-card">
                     <p class="review-text">"This platform transformed my career. The courses are practical, up-to-date, and the instructors are amazing. I landed my dream job as a Full Stack Developer just weeks after completing the certification track!"</p>
                     <div class="reviewer">
-                        <img src="images/review.png" alt="Student Name" />
+                        <img src="images/neha_final.png" alt="Neha Gupta" />
                         <div class="reviewer-info">
-                            <h4>Sarah Jenkins</h4>
+                            <h4>Neha Gupta</h4>
                             <p>Software Developer</p>
                         </div>
                     </div>
@@ -681,9 +683,9 @@
                     <div class="footer-col">
                         <h4>Contact</h4>
                         <ul>
-                            <li>info@learnflow.com</li>
-                            <li>+1 (555) 123-4567</li>
-                            <li>123 Education Lane, Tech City</li>
+                            <li>sujen12learnflow@gmail.com</li>
+                            <li>93285 92154</li>
+                            <li>Junagadh City</li>
                         </ul>
                     </div>
                 </div>
